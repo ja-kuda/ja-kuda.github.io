@@ -35,7 +35,7 @@
       "title": "Magic", "id": "magic", "file": "04-magic.md",
       "sections": [
         { "title": "Arcane weaving", "id": "arcane-weaving", "file": "04-1-arcane-weaving.md" },
-        { "title": "Threads",        "id": "threads",        "file": "04-2-threads.md" },
+        { "title": "The cost of magic", "id": "threads",        "file": "04-2-threads.md" },
         { "title": "Elements",       "id": "elements",       "file": "04-3-elements.md" },
         { "title": "Static magic",   "id": "static-magic",   "file": "04-4-static-magic.md" }
       ]

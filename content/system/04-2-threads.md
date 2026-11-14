@@ -1,4 +1,4 @@
-# Threads
+# The cost of magic
 
 **Null** is what exists behind the fabric of reality – an indescribable plane of cosmic energy, a state in which time, space and physical laws do not exist, a space in which everything and nothing exist at the same time and there are no recognizable patterns.
 
@@ -35,10 +35,13 @@ This can show as temporary or permanent effects – up to arcane scars:
 > | Threads pulled | Feedback |
 > |---|---|
 > | **0–3** | None |
-> | **4–6** | a lvl 1 wound, either a temporary arcane scar **or** a temporary changes in reality  |
+> | **4–6** | a lvl 1 wound, either a temporary arcane scar **or** temporary changes in reality  |
 > | **7–8** | a lvl 2 wound, a temporary arcane scar, a temporary changes in reality |
 > | **9+** | a lvl 3 wound, a permanent arcane scar, permanent changes in reality |
 
+## Arcane scars
+
+When a weaver channels arcane threads through their body to rewrite reality, they 
 Arcane scars mark the character as an arcane weaver and always depend on the arcane element used.
 
 > [!example]

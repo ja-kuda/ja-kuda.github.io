@@ -2341,6 +2341,28 @@
       }
     }
   },
+  "Varkskov": {
+    "eras": {
+      "after-rogamon": {
+        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "province": "Altenbrunn",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO"
+      },
+      "present": {
+        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "province": "Neue Expansion",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO"
+      }
+    }
+  },
   "Vinara": {
     "eras": {
       "after-rogamon": {
