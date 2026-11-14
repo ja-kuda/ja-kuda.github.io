@@ -35,9 +35,9 @@ This can show as temporary or permanent effects – up to arcane scars:
 > | Threads pulled | Feedback |
 > |---|---|
 > | **0–3** | None |
-> | **4–6** | + Consequences |
-> | **7–8** | ++ Consequences |
-> | **9+** | +++ Consequences **and an arcane scar** |
+> | **4–6** | a lvl 1 wound, either a temporary arcane scar **or** a temporary changes in reality  |
+> | **7–8** | a lvl 2 wound, a temporary arcane scar, a temporary changes in reality |
+> | **9+** | a lvl 3 wound, a permanent arcane scar, permanent changes in reality |
 
 Arcane scars mark the character as an arcane weaver and always depend on the arcane element used.
 
