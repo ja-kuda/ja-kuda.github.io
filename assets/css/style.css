@@ -887,3 +887,10 @@ body.map-page .site-footer { display: none; }
 .map-measure .mm-actions { display: flex; gap: 6px; }
 .map-measure .btn[disabled] { opacity: .45; pointer-events: none; }
 @media (max-width: 760px) { .map-measure { top: 118px; bottom: auto; left: 14px; right: 70px; width: auto; transform: none; } }
+
+/* wheel of elements (System → Elements, Lore → Magic): transparent image on the dark page,
+   a faint light outline keeps dark symbols (Entropy, Mind, Life) readable */
+.md img[src$="element-wheel.png"] {
+  width: min(560px, 100%); height: auto;
+  filter: drop-shadow(0 0 1px rgba(238, 230, 240, .5)) drop-shadow(0 0 28px rgba(166, 96, 168, .22));
+}
