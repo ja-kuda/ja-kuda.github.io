@@ -757,6 +757,28 @@
       }
     }
   },
+  "Hauptquartier": {
+    "eras": {
+      "after-rogamon": {
+        "type": "TODO: Headquarters / City / Town / Village / Castle / Ruin",
+        "province": "Altenbrunn",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO"
+      },
+      "present": {
+        "type": "TODO: Headquarters / City / Town / Village / Castle / Ruin",
+        "province": "Neue Expansion",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO"
+      }
+    }
+  },
   "Henkers Krone": {
     "eras": {
       "after-rogamon": {
@@ -788,7 +810,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO"
+        "text": "Obwohl die Hauptstadt der Region Ardahall ist, ist es Heulerten, wo sich der Großteil der Macht von Altenbrunn versammelt. Die Stadt wird von den zahlreichen Gilden und Organisationen regiert und bildet sowohl das Handels- als auch das Bevölkerungszentrum der Region. Das Zentrum der Stadt bildet der mittig gelegene Hafen mit den Helmgard-Kais und dem Fischbogen. Im höher gelegen Westen finden sich die Gildenviertel und die alte Stadt, Überbleibsel aus der Zeit während Rogamons Herrschaft. Die höchsten Punkte beherbergen die Oberstadt, die neuesten Viertel, in denen die reichen und mächtigen ihre Stadthäuser und Anwesen besitzen. Die tiefer gelegenen östlichen Gebiete der Stadt nennen sich die Senke. Diese Gebiete werden regelmäßig überschwemmt und sind daher eher mit einem Armenviertel"
       },
       "present": {
         "type": "City",
