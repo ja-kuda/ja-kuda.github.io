@@ -36,6 +36,10 @@ content/       ← EVERYTHING YOU WRITE – edit only here
 
 ---
 
+## Browser cache (after changing JavaScript or CSS)
+
+The pages load the scripts and the stylesheet with a version number, e.g. `assets/js/reader.js?v=20261129`. Browsers keep these files for a while; if the JSON/Markdown content is new but a browser still has an old script, things can break (e.g. new menu entries leading to the introduction). **Whenever a `.js` or `.css` file changes, raise the number in all `.html` files** (search & replace `?v=20261129` with the new date) – then every visitor gets the new files at once.
+
 ## TODO placeholders
 
 Texts that are not written yet are marked with **TODO** – in `content/map/locations.json`, `content/lore/realms.json` and the realm texts in `content/lore/lands/realms/`. Search a file for `TODO` to find what is left.
