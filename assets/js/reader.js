@@ -22,30 +22,34 @@
     document.title = `Ambition – ${data.title}`;
 
     /* flatten chapters for paging */
+    /* "sections" can be nested: a section may have "sections" of its own (shown indented in the menu) */
     const flat = [];
-    (data.chapters || []).forEach((ch) => {
-      ch.id = ch.id || A.slug(ch.title);
-      flat.push({ ...ch, parent: null });
-      (ch.sections || []).forEach((s) => {
-        s.id = s.id || A.slug(s.title);
-        flat.push({ ...s, parent: ch });
-      });
+    const walk = (list, parent) => (list || []).forEach((c) => {
+      c.id = c.id || A.slug(c.title);
+      flat.push({ ...c, parent });
+      walk(c.sections, c);
     });
+    walk(data.chapters, null);
+    const parents = {};
+    const mapParents = (list, parent) => (list || []).forEach((c) => { parents[c.id] = parent; mapParents(c.sections, c); });
+    mapParents(data.chapters, null);
     const byId = Object.fromEntries(flat.map((c) => [c.id, c]));
     const cache = {};
     const fetchMd = (c) => (cache[c.id] ||= A.loadText(base + c.file).catch((e) => `> [!rule] Missing file\n> ${e.message}`));
 
-    /* table of contents */
+    /* table of contents (any depth) */
+    function tocItems(list, depth) {
+      return (list || []).map((c) => `
+        <li><a ${depth === 0 ? 'class="top" ' : ""}href="#${c.id}" data-id="${c.id}">${A.esc(c.title)}</a>
+          ${(c.sections || []).length ? `<ol>${tocItems(c.sections, depth + 1)}</ol>` : ""}
+        </li>`).join("");
+    }
     tocEl.innerHTML = `
       <div class="search">
         <input type="search" id="toc-search" placeholder="Search ${A.esc(data.title || "")}…" aria-label="Search">
       </div>
       <div class="results hidden" id="toc-results"></div>
-      <ol id="toc-list">${(data.chapters || []).map((ch) => `
-        <li><a class="top" href="#${ch.id}" data-id="${ch.id}">${A.esc(ch.title)}</a>
-          ${(ch.sections || []).length ? `<ol>${ch.sections.map((s) => `<li><a href="#${s.id}" data-id="${s.id}">${A.esc(s.title)}</a></li>`).join("")}</ol>` : ""}
-        </li>`).join("")}
-      </ol>`;
+      <ol id="toc-list">${tocItems(data.chapters, 0)}</ol>`;
 
     const toggle = document.getElementById("toc-toggle");
     if (toggle) toggle.addEventListener("click", () => {
@@ -89,7 +93,9 @@
       const idx = flat.indexOf(ch);
       const prev = flat[idx - 1], next = flat[idx + 1];
       const image = ch.image || meta.image;
-      const crumbs = ch.parent ? `${A.esc(data.title)} · ${A.esc(ch.parent.title)}` : A.esc(data.title);
+      const chain = [];
+      for (let p = parents[ch.id]; p; p = parents[p.id]) chain.unshift(p.title);
+      const crumbs = [data.title, ...chain].map(A.esc).join(" · ");
       articleEl.innerHTML = `
         ${image ? `<div class="cover"><img src="${image}" alt=""></div>` : ""}
         <div class="crumbs">${crumbs}</div>

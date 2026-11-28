@@ -81,7 +81,7 @@ Open `content/system/chapters.json` (or `content/lore/…`). Each entry points t
 ```
 
 - Order in the file = order on the website.
-- Sub-chapters go into `"sections": [ … ]` of a chapter.
+- Sub-chapters go into `"sections": [ … ]` of a chapter. A section can have its own `"sections"` – they are indented one more step in the menu (e.g. *Ancestry talents* … *Static spells* under *Talents*).
 - Optional: `"id"` (the link name after `#`, otherwise made from the title) and `"image"` (a cover picture shown on top of the chapter).
 - The file names don't matter to the website – the numbers are just to keep the folder tidy.
 

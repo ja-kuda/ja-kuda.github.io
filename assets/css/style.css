@@ -317,6 +317,9 @@ label.field > span { display: block; font-size: .85rem; color: var(--muted); mar
 .toc a.top { font-family: var(--font-display); color: var(--text); font-size: .98rem; letter-spacing: .03em; }
 .toc ol ol { margin: 2px 0 8px 10px; padding-left: 8px; border-left: 1px solid var(--line-soft); }
 .toc ol ol a { font-size: .9rem; padding: 4px 10px; }
+.toc ol ol ol { margin: 0 0 4px 6px; }
+.toc ol ol ol a { font-size: .85rem; padding: 3px 10px; color: var(--faint); }
+.toc ol ol ol a:hover, .toc ol ol ol a[aria-current="true"] { color: #fff; }
 .toc a[aria-current="true"] { color: #fff; background: linear-gradient(90deg, rgba(166,96,168,.35), transparent); border-left-color: var(--crystal); }
 .toc .results a small { display: block; color: var(--faint); font-size: .8rem; margin-top: 2px; }
 .toc .results p { font-size: .88rem; color: var(--faint); padding: 0 10px; }

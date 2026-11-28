@@ -1,5 +1,5 @@
 {
-  "_help": "Order here = order on the website. 'sections' are sub-chapters. 'id' is the link name after # (optional).",
+  "_help": "Order here = order on the website. 'sections' are sub-chapters – a section can have 'sections' of its own (shown indented in the menu, like the talent pages under Talents). 'id' is the link name after # (optional).",
   "title": "System",
   "eyebrow": "Rules",
   "icon": "assets/img/icons/system.png",
@@ -13,12 +13,16 @@
         { "title": "Ancestry",           "id": "ancestry",           "file": "02-2-ancestry.md" },
         { "title": "Wounds",             "id": "wounds",             "file": "02-3-wounds.md" },
         { "title": "Skills",             "id": "skills",             "file": "02-4-skills.md" },
+        {
+          "title": "Talents",            "id": "talents",            "file": "02-6-talents.md",
+          "sections": [
+            { "title": "Ancestry talents",    "id": "ancestry-talents",  "file": "02-7-ancestry-talents.md" },
+            { "title": "Talents by archetype","id": "archetype-talents", "file": "02-8-archetype-talents.md" },
+            { "title": "Aspect talents",      "id": "aspect-talents",    "file": "02-9-aspect-talents.md" },
+            { "title": "Static spells",       "id": "static-spells",     "file": "02-10-static-spells.md" }
+          ]
+        },
         { "title": "Arcs",               "id": "arcs",               "file": "02-5-arcs.md" },
-        { "title": "Talents",            "id": "talents",            "file": "02-6-talents.md" },
-        { "title": "Ancestry talents",   "id": "ancestry-talents",   "file": "02-7-ancestry-talents.md" },
-        { "title": "Talents by archetype","id": "archetype-talents", "file": "02-8-archetype-talents.md" },
-        { "title": "Aspect talents",     "id": "aspect-talents",     "file": "02-9-aspect-talents.md" },
-        { "title": "Static spells",      "id": "static-spells",      "file": "02-10-static-spells.md" },
         { "title": "Character creation", "id": "character-creation", "file": "02-11-character-creation.md" }
       ]
     },
