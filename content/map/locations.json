@@ -1028,7 +1028,12 @@
         },
         "text": "Although Ardahall is the capital of the region, it is in Heulerten that most of Altenbrunn's power gathers. The town is ruled by its many guilds and organisations and is both the trading and the population centre of the region. At its heart lies the harbour, with the Helmgard-Kais and the Fischbogen. In the higher west are the guild quarters and the old town, remnants from the time of Rogamon's reign. The highest points hold the Oberstadt, the newest quarters, where the rich and powerful own their town houses and estates. The lower eastern parts of the town are called Senke. They are flooded regularly and are therefore closer to a slum.",
         "sublocations": {
-          "TODO: name of a quarter or place": "TODO: short description"
+          "Oberstadt": "Der am höchsten gelegene und modernste Teil der Stadt, hier residieren die Reichen und Mächtigen. Die Luft ist angenehm und der Lärm der Stadt verstummt.",
+		  "Altstadt": "Enge Gassen und dicht aneinandergedrängte Häuser prägen hier das Bild, ein kleiner Teil des Viertels ist noch immer kaum bewohnt, wie in vielen Städten, die sich nach Rogamons Fall wieder erhoben oder aufgebaut wurden. Die Aschviertel sind Heimat für einige wenige, die aus dem Leben der Stadt verschwinden wollen.",
+		  "Gildenviertel": "Die großen, teilweise übergroßen Gebäude dienen den verschiedenen Handelsgilden als Hauptsitze und in der Gildenhalle von Heulerten werden täglich Deals ausgehandelt, Routen beschlossen und vor allem viel gestritten.",
+		  "Hafen": "Heulertens beeindruckender Hafen erstreckt sich über die Nordseite der Stadt und ist ein Ort der niemals ruht. An den großen Pieren legen nicht nur Handelsschiffe, sondern auch immer häufiger große Schiffe aus Tralien an, während im Fischbogen die Fänge des tages und alle weiteren Waren gehandelt werden.",
+		  "Die Senke": "Im Osten der Stadt, dort wo sie am flachsten ist, kommt es regelmäßig zu Überschwmmungen und Fluten. Der Stadtteil ist daher bei den meisten Bewohnern, die es sich leisten können, unbeliebt und ähnelt an einigen Stellen gar Slums. Auch hier tobt das Leben wie in ganz Heulerten, allerdings werden die Geschäfte etwas dreckiger und die Sprache rauer.",
+		  "Kellerstadt": "In den alten Gewölben unter der Stadt, die einst Lagerhallen und Keller waren, hat sich eine zweite Stadt gebildet, die unerkannt direkt unter den Füßen der reichen Händler und Arbeiter liegt. Hier gilt das Gesetz der Straße, Mord und Schwarzmarkthandel gehören hier zum guten Geschäft. Misery ist ein Name, der Achtung auslöst, aber auch andere Ganoven versuchen sich ihren Weg an die Spitze zu erarbeiten."
         }
       },
       "present": {
@@ -1082,7 +1087,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Ein bleibeter Anlegepunkt für Handelsschiffe aus dem Osten Bregoniens. Hier kann eingekehrt werden, Pause gamcht werden und vor allem können vor den längeren Strecken hier noch Reparaturen an den Schiffen vorgenommen werden. Die Stadt hat keinen richtigen Hafen, nachdem dieser von Rogamons Armeen in Schutt und Asche gelegt wurde. Stattdessen legen die Schiffe direkt am Strand von Hütjengrim an, ermöglicht durch die steilen Klippen unter Wasser, die eine Fahrtiefe bis beinahe an die Stadt heran erlauben.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -1110,9 +1115,9 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Etwas Abseits vom Geschehen in der Speermark liegt Infona versteckt im Sichelforst. Ursprünglich ist die Stadt nur ein Schrein für Inferna gewesen, hat sich allerdings in den letzten Jahren schnell zu einem Zufluchtsort für Orovsa, Korna und Hinan entwickelt. Obwohl jeder hier willkommen ist, wird Intoleranz hart bestraft und mit dem Exil aus der Gemeinschaft belegt.",
         "sublocations": {
-          "TODO: name of a quarter or place": "TODO: short description"
+          "Schrein für Inferna": "Eine Gebetsstätte an die Göttin der Orvosa, an der eine ewige Flamme brennt."
         }
       },
       "present": {
@@ -1132,13 +1137,13 @@
   "Kamrum": {
     "eras": {
       "after-rogamon": {
-        "type": "Ghost town",
+        "type": "City",
         "province": "Silbertal",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "A town on the shore of the Twins.\n\nAfter the short silver rush ran dry, the town emptied and became a ghost town.",
+        "text": "Kamrum, genau wie ihre Zwillingstadt Kilrum profitiert von dem Silberrausch, den die Provinz in den jungen Jahren nach Rogamon erlebt. Auch, wenn sie nicht an den Status und den Reichtum Kilrum herankommt, so bildet sie eine wichtige politische und militärische Position in der Gegend.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -1150,7 +1155,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "A town on the shore of the Twins.",
+        "text": "A town on the shore of the Twins.\n\nAfter the short silver rush ran dry, the town emptied and became a ghost town.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -1160,13 +1165,13 @@
   "Kilrum": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Capital City of Silbertal",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Kilrum ist eine junge Stadt, kurz nach Rogamons Fall gegründet stieg sie schnell zu beeindruckender Größe und Status auf, als klar wurde, dass die Böden reich mit Silber waren. Nach dem Bürgerkrieg, in dem sich Silbertal von Altenbrunn abtrennte begannen geschickte Politiker und Warlords schnell die Macht über die nun unabhängige Provinz zu sichern und eine Ära von Stabilität hervorbringen zu wollen.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -1250,7 +1255,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Die junge Stadt liegt in einer günstigen Lage, zu beiden Seiten des Bouclaires und in einem Gebiet in dem sich hervorragend Wein anbauen lässt.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -2812,7 +2817,7 @@
   "Terano": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Town",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
@@ -2840,13 +2845,13 @@
   "Tiefenstark": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Village",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "A Durag village.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -2868,13 +2873,13 @@
   "Tierafni": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Village",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "A tiny settlement of discarded and lost Orvosa.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -2902,7 +2907,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "A local trading hub that controls the trade from and to the south of Akudia through one of the two knwon passes over the mountains.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -2924,13 +2929,13 @@
   "Trandstein": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Town",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "A small town on the outskirts of a heavily forested area.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -2952,13 +2957,13 @@
   "Trostenheim": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
-        "province": "TODO",
+        "type": "Fortified City",
+        "province": "Triften",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Trostenheim guards the northern Entrance into Triften and the eastern Realms. Once a trading hub, now more of a Castle to safeguard against the undead within the Expansion in the north.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -2980,13 +2985,13 @@
   "Ur'Bara": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Settlement",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Not much is known about the Town called Ur'Bara. Its history dates back to the age of the elves and it was unharmed by Rogamons reign. It lies on top of a mostly dormant volcano and is said to be a special place.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3014,7 +3019,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "A small town known for fishing and its blue tiled roofs.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3036,13 +3041,13 @@
   "Vinara": {
     "eras": {
       "after-rogamon": {
-        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "type": "Capital City of the Sommerlichtküste",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Deep within the hot and humid Sonnenbecken, the Capital city Vinara is woven into the surrounding nature, giant trees haven been used as pillars on which platforms are built, raising a big portion of the city above ground.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3064,13 +3069,13 @@
   "Weißstein": {
     "eras": {
       "after-rogamon": {
-        "type": "Capital City",
+        "type": "Capital City of Weißküst",
         "province": "Weißküst",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "Weißstein or sometimes called the jewel of the north managed to regain its status as one of the most beautiful cities on the continent which was written about long before Rogamon conquered the continent and let it fall to decay. Rich soils, valuable gems and metals and a defensive position on top of the highest point of the sheer white cliffs on the northern end of the Krabbenarm make Weißstein a sight to behold. Day and night stonemasons, woodcarvers and other workers imrpove and rebuilt the city in its former image. The city is build as a big circle with the castle in the center and multiple potrusions stretching out in different directions, almost creating the image of a star.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3098,7 +3103,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "One of the main trading hubs along the northern coast and the capital city of the province with the same name. Westkliff is a heavily fortified and martial looking city that stands tall on the rough coastline and tricky waters below.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3126,7 +3131,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "A quiet town which houses many adventurers and explorers that venture out into the Tralian wilderness to find artifacts and riches. Though they mostly find death and undead, the city is known for the unlimited potential that awaits in the south. The last few years a guild has emerged that vows to catalog and research the many creatures and lifeforms on Akudia which have been forgotten or which there is no knowledge to be found yet.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3151,10 +3156,10 @@
         "type": "Ruins",
         "province": "Expansion",
         "facts": {
-          "Ruler": "The last Lord of Winterglehn was Arnil Fang, though many would argue that the city was really ruled by Modyi, a shrewd businessman and mob-boss.",
-          "Population": "TODO"
+          "Ruler": "Whatever remains of Rogamon",
+          "Population": "0"
         },
-        "text": "The largest city of the continent, at the tip of the Expansion's coast where the Salt Road begins.\n\nAbandoned in year 0. Later rebuilt on the ruins of Old Winterglehn and soon rising to new greatness, fed by fertile soil, rich forests and the treasures still hidden in the ruins.\n\nCentre of trade of the Expansion – and of crime and corruption. Theoretically anyone can get rich here; few do.",
+        "text": "Once upton a time Winterglehn was the seat of the most influential king of Akudia. That was until he ordered the capture and murder of countless children that showed signs of Nekromancy. One of these children was Rogamon, who later on rose to power an infamy as the Nekromancer King that would rule the whole Continent for centuries. His conquest began in Winterglehn and when he was finally slain by Lord Rabenhorst and his fellowship, the city was subsequently destroyed. Today all that remains are the riches that once made the city powerful and the undead that were left behind, lost and feral after their masters death.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         },
@@ -3164,7 +3169,7 @@
         "type": "Ruins",
         "province": "New Expansion",
         "facts": {
-          "Ruler": "TODO",
+          "Ruler": "The last Lord of Winterglehn was Arnil Fang, though many would argue that the city was really ruled by Modyi, a shrewd businessman and mob-boss.",
           "Population": "TODO"
         },
         "text": "The largest city of the continent, at the tip of the Expansion's coast where the Salt Road begins.\n\nMostly destroyed when Rogamon was brought back to life around year 225. Merchants and guild members who saved their goods now hold great power in the New Expansion.",
@@ -3184,7 +3189,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "Home of the academy Ars Arkanum. The weave is especially strong here.",
+        "text": "Während Rogamons Herrschaft die viele Jahrhunderte anhielt, wurden Weber und Magier verfolgt und getötet. Einer der wenigen Zufluchtspunkte für all jene, die gejagt wurden, war der hohe Norden, beinahe unbewohnbar, wenn es nicht um die Magie der Weber wäre, wurde Winters Ende zu einer Bastion, in der Magier aufgenommen und ausgebildet wurden.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3212,7 +3217,7 @@
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "A city on both banks of the Siechlauf, joined by a great bridge that is also its market. Beneath it lies the Dark Harbour, a maze of tunnels.",
+        "text": "Einst eine Handels- und Handwerkerstadt. Noch immer von Untoten in der Expansion besetzt und daher unbewohnbar.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
@@ -3234,13 +3239,13 @@
   "Zwillingsquell": {
     "eras": {
       "after-rogamon": {
-        "type": "City",
+        "type": "Fortified City",
         "province": "TODO",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
         },
-        "text": "TODO",
+        "text": "In den Zeiten, als Lord Albrecht Falkenried die Kontrolle über sowohl Silbertal, als auch Altenbrunn führte, war Zwillingsquell die zweite wichtige Grenzfestung/Stadt im Land. Nachdem der Lord verschwand und die beiden Provinzen in einen Bürgerkrieg verfielen, war es Zwillingsquell, welches zum Hauptstützpunkt der Armee von Silbertal wurde. Zeitgleich stellte die Festungsstadt einen wichtigen Ort für die Verteidigung gegen die Untoten aus der Expansion dar.",
         "sublocations": {
           "TODO: name of a quarter or place": "TODO: short description"
         }
