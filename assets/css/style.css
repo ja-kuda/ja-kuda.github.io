@@ -509,6 +509,7 @@ body.map-page .site-footer { display: none; }
   radial-gradient(ellipse at center, #2a3340 0%, #141820 70%); }
 .map-viewport.dragging { cursor: grabbing; }
 .map-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.map-viewport, .map-viewport * { -webkit-user-select: none; user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; }
 .map-stage svg { display: block; }
 .map-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-family: var(--font-display); letter-spacing: .15em; }
 .map-loading img { width: 80px; animation: pulse 1.4s ease-in-out infinite; display: block; margin: 0 auto 12px; }
@@ -894,3 +895,18 @@ body.map-page .site-footer { display: none; }
   width: min(560px, 100%); height: auto;
   filter: drop-shadow(0 0 1px rgba(238, 230, 240, .5)) drop-shadow(0 0 28px rgba(166, 96, 168, .22));
 }
+
+/* sublocations in the map info panel (quarters, sights …) – collapsed until clicked */
+.map-info .sublocs { margin: 14px 0 16px; }
+.map-info .sublocs h3 { font-family: var(--font-display); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--crystal); margin: 0 0 8px; }
+.map-info .subloc { background: var(--surface); border-left: 2px solid var(--line); margin: 0 0 6px; transition: border-color .15s; }
+.map-info .subloc[open] { border-left-color: var(--crystal-2); }
+.map-info .subloc summary { list-style: none; cursor: pointer; padding: 9px 12px 9px 30px; position: relative; display: flex; align-items: baseline; gap: 10px; }
+.map-info .subloc summary::-webkit-details-marker { display: none; }
+.map-info .subloc summary::before { content: ""; position: absolute; left: 12px; top: 50%; width: 7px; height: 7px; margin-top: -5px; border-right: 2px solid var(--crystal-2); border-bottom: 2px solid var(--crystal-2); transform: rotate(-45deg); transition: transform .15s; }
+.map-info .subloc[open] summary::before { transform: rotate(45deg); margin-top: -6px; }
+.map-info .subloc summary:hover .nm { color: #fff; }
+.map-info .subloc .nm { font-weight: 600; }
+.map-info .subloc small { color: var(--faint); font-size: .8rem; margin-left: auto; }
+.map-info .subloc .md { padding: 0 14px 10px 30px; font-size: .93rem; }
+.map-info .subloc .md > :first-child { margin-top: 0; }

@@ -253,6 +253,16 @@ The symbols from Lionafire are saved as `content/images/gods/<name>.webp`. To ch
   }
 }
 ```
+**Sublocations** (quarters of a city, a tavern, a temple, a pass in the mountains …) go under `"sublocations"` – in an era block for places, directly on the entry for mountains, forests, rivers and islands. They appear in the info panel under "Places within", collapsed until clicked:
+
+```json
+"sublocations": {
+  "Helmgard Quays": { "type": "Harbour", "text": "The busy quays at the heart of the harbour." },
+  "Senke": "The flooded eastern lowlands – closer to a slum."
+}
+```
+The value is either just the text, or `type` + `text`. Every entry already has a stub `"TODO: name of a quarter or place": "TODO: short description"` – replace it, add as many as you like, and anything starting with TODO stays hidden.
+
 **Mountains, forests, rivers & lakes and islands have only one entry** for both eras – no `"eras"`, just `type`, `province`, `text` (and optional `image`, `lore`):
 
 ```json

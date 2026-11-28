@@ -91,8 +91,18 @@
     const pts = new Map();
     let last = null, moved = 0, pinch = null, downHit = null;
 
+    // never let the browser select or drag the map's text – a stray selection blocked panning
+    viewport.addEventListener("selectstart", (e) => e.preventDefault());
+    viewport.addEventListener("dragstart", (e) => e.preventDefault());
+
     viewport.addEventListener("pointerdown", (e) => {
       if (e.button !== 0 && e.pointerType === "mouse") return;
+      if (e.pointerType === "mouse") {
+        e.preventDefault();                                   // no text selection while dragging
+        const sel = window.getSelection && window.getSelection();
+        if (sel && !sel.isCollapsed) sel.removeAllRanges();   // clear a selection left over from before
+        if (document.activeElement && document.activeElement !== document.body && document.activeElement.blur) document.activeElement.blur();
+      }
       downHit = measure.on ? null : hitAt(e.clientX, e.clientY);
       setHover(null);
       viewport.setPointerCapture(e.pointerId);
@@ -441,7 +451,23 @@
       </div>
       ${infoEra !== era ? `<p class="info-era-note">Showing <b>${A.esc(eraObj.name)}</b> – the map shows ${A.esc(lore.eraById[era].name)}. <a href="#" data-info-era="${era}">Back to the map's era</a></p>` : ""}` : "";
 
-    const generalText = e.text ? `<div class="md">${A.md(e.text)}</div>` : "";
+    // "sublocations" (quarters, sights …): { "Name": "text" } or { "Name": { "type": "…", "text": "…" } }
+    const subloc = (obj) => {
+      const items = Object.entries(obj || {})
+        .filter(([k, v]) => !A.isTodo(k) && v != null)
+        .map(([k, v]) => [k, typeof v === "string" ? { text: v } : v])
+        .filter(([, d]) => d && (d.text || d.type));
+      return items.length ? `
+        <section class="sublocs">
+          <h3>Places within</h3>
+          ${items.map(([k, d]) => `
+            <details class="subloc">
+              <summary><span class="nm">${A.esc(k)}</span>${d.type ? `<small>${A.esc(d.type)}</small>` : ""}</summary>
+              ${d.text ? `<div class="md">${A.md(d.text)}</div>` : ""}
+            </details>`).join("")}
+        </section>` : "";
+    };
+    const generalText = (e.text ? `<div class="md">${A.md(e.text)}</div>` : "") + subloc(e.sublocations);
     const hint = label && label.unnamed
       ? `<p class="empty">This object has no name in the map file yet.<br>Give it an ID (Inkscape: Object properties → ID, Affinity: layer name) and add a description in <code>content/map/locations.json</code> under that name.</p>`
       : !e.text && !ev && !e.eras && !realm ? `<p class="empty">No description yet.<br>Add one in <code>content/map/locations.json</code> under the name <code>"${A.esc(name)}"</code>.</p>` : "";
@@ -450,6 +476,7 @@
         <span class="era-tag">${A.esc(eraObj.name)}</span>
         ${eraFacts.length ? `<dl class="facts">${eraFacts.map(([k, v]) => `<dt>${A.esc(k)}</dt><dd>${A.inline(String(v))}</dd>`).join("")}</dl>` : ""}
         ${ev.text ? `<div class="md">${A.md(ev.text)}</div>` : ""}
+        ${subloc(ev.sublocations)}
       </section>` : (lore && !realm && e.eras ? `<p class="empty era-empty"><span class="era-tag">${A.esc(eraObj.name)}</span><br>Nothing recorded for this era yet – add it in <code>locations.json</code> under <code>"eras": { "${infoEra}": { … } }</code>.</p>` : "");
 
     const img = (ev && ev.image) || e.image;
