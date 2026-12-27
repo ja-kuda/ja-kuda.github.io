@@ -1,5 +1,5 @@
 {
-  "_help": "layers: id = layer id in the SVG, label = name of the switch, visible = shown at start, type = makes names clickable, items = shapes/areas makes objects clickable. Layers with the SAME label form one switch. Add \"eras\": [\"present\"] to a layer to show it only in those eras; layers of that switch without \"eras\" are used in all other eras. The top-level \"eras\" lists the eras the map offers (era id → the year the map shows); other eras (e.g. Before Rogamon) are only in the Lore.",
+  "_help": "maxZoom (bottom) = how far you can zoom in, as a multiple of the whole-map view (50 = 50×). layers: id = layer id in the SVG, label = name of the switch, visible = shown at start, type = makes names clickable, items = shapes/areas makes objects clickable. Layers with the SAME label form one switch. Add \"eras\": [\"present\"] to a layer to show it only in those eras; layers of that switch without \"eras\" are used in all other eras. The top-level \"eras\" lists the eras the map offers (era id → the year the map shows); other eras (e.g. Before Rogamon) are only in the Lore.",
   "svg": "content/map/Akudia_full_1.svg",
   "title": "Akudia",
   "eras": {
@@ -103,5 +103,5 @@
       "kmPerDay": 130
     }
   ],
-  "maxZoom": 20
+  "maxZoom": 50
 }

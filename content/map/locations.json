@@ -1029,11 +1029,11 @@
         "text": "Although Ardahall is the capital of the region, it is in Heulerten that most of Altenbrunn's power gathers. The town is ruled by its many guilds and organisations and is both the trading and the population centre of the region. At its heart lies the harbour, with the Helmgard-Kais and the Fischbogen. In the higher west are the guild quarters and the old town, remnants from the time of Rogamon's reign. The highest points hold the Oberstadt, the newest quarters, where the rich and powerful own their town houses and estates. The lower eastern parts of the town are called Senke. They are flooded regularly and are therefore closer to a slum.",
         "sublocations": {
           "Oberstadt": "Der am höchsten gelegene und modernste Teil der Stadt, hier residieren die Reichen und Mächtigen. Die Luft ist angenehm und der Lärm der Stadt verstummt.",
-		  "Altstadt": "Enge Gassen und dicht aneinandergedrängte Häuser prägen hier das Bild, ein kleiner Teil des Viertels ist noch immer kaum bewohnt, wie in vielen Städten, die sich nach Rogamons Fall wieder erhoben oder aufgebaut wurden. Die Aschviertel sind Heimat für einige wenige, die aus dem Leben der Stadt verschwinden wollen.",
-		  "Gildenviertel": "Die großen, teilweise übergroßen Gebäude dienen den verschiedenen Handelsgilden als Hauptsitze und in der Gildenhalle von Heulerten werden täglich Deals ausgehandelt, Routen beschlossen und vor allem viel gestritten.",
-		  "Hafen": "Heulertens beeindruckender Hafen erstreckt sich über die Nordseite der Stadt und ist ein Ort der niemals ruht. An den großen Pieren legen nicht nur Handelsschiffe, sondern auch immer häufiger große Schiffe aus Tralien an, während im Fischbogen die Fänge des tages und alle weiteren Waren gehandelt werden.",
-		  "Die Senke": "Im Osten der Stadt, dort wo sie am flachsten ist, kommt es regelmäßig zu Überschwmmungen und Fluten. Der Stadtteil ist daher bei den meisten Bewohnern, die es sich leisten können, unbeliebt und ähnelt an einigen Stellen gar Slums. Auch hier tobt das Leben wie in ganz Heulerten, allerdings werden die Geschäfte etwas dreckiger und die Sprache rauer.",
-		  "Kellerstadt": "In den alten Gewölben unter der Stadt, die einst Lagerhallen und Keller waren, hat sich eine zweite Stadt gebildet, die unerkannt direkt unter den Füßen der reichen Händler und Arbeiter liegt. Hier gilt das Gesetz der Straße, Mord und Schwarzmarkthandel gehören hier zum guten Geschäft. Misery ist ein Name, der Achtung auslöst, aber auch andere Ganoven versuchen sich ihren Weg an die Spitze zu erarbeiten."
+          "Altstadt": "Enge Gassen und dicht aneinandergedrängte Häuser prägen hier das Bild, ein kleiner Teil des Viertels ist noch immer kaum bewohnt, wie in vielen Städten, die sich nach Rogamons Fall wieder erhoben oder aufgebaut wurden. Die Aschviertel sind Heimat für einige wenige, die aus dem Leben der Stadt verschwinden wollen.",
+          "Gildenviertel": "Die großen, teilweise übergroßen Gebäude dienen den verschiedenen Handelsgilden als Hauptsitze und in der Gildenhalle von Heulerten werden täglich Deals ausgehandelt, Routen beschlossen und vor allem viel gestritten.",
+          "Hafen": "Heulertens beeindruckender Hafen erstreckt sich über die Nordseite der Stadt und ist ein Ort der niemals ruht. An den großen Pieren legen nicht nur Handelsschiffe, sondern auch immer häufiger große Schiffe aus Tralien an, während im Fischbogen die Fänge des tages und alle weiteren Waren gehandelt werden.",
+          "Die Senke": "Im Osten der Stadt, dort wo sie am flachsten ist, kommt es regelmäßig zu Überschwmmungen und Fluten. Der Stadtteil ist daher bei den meisten Bewohnern, die es sich leisten können, unbeliebt und ähnelt an einigen Stellen gar Slums. Auch hier tobt das Leben wie in ganz Heulerten, allerdings werden die Geschäfte etwas dreckiger und die Sprache rauer.",
+          "Kellerstadt": "In den alten Gewölben unter der Stadt, die einst Lagerhallen und Keller waren, hat sich eine zweite Stadt gebildet, die unerkannt direkt unter den Füßen der reichen Händler und Arbeiter liegt. Hier gilt das Gesetz der Straße, Mord und Schwarzmarkthandel gehören hier zum guten Geschäft. Misery ist ein Name, der Achtung auslöst, aber auch andere Ganoven versuchen sich ihren Weg an die Spitze zu erarbeiten."
         }
       },
       "present": {
@@ -1123,6 +1123,34 @@
       "present": {
         "type": "TODO: City / Town / Village / Castle / Ruin",
         "province": "Tralian Imperium",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO",
+        "sublocations": {
+          "TODO: name of a quarter or place": "TODO: short description"
+        }
+      }
+    }
+  },
+  "Kahlnacht": {
+    "eras": {
+      "after-rogamon": {
+        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "province": "Altenbrunn",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO",
+        "sublocations": {
+          "TODO: name of a quarter or place": "TODO: short description"
+        }
+      },
+      "present": {
+        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "province": "Neue Expansion",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
@@ -3139,6 +3167,34 @@
       "present": {
         "type": "TODO: City / Town / Village / Castle / Ruin",
         "province": "TODO",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO",
+        "sublocations": {
+          "TODO: name of a quarter or place": "TODO: short description"
+        }
+      }
+    }
+  },
+  "Windesee": {
+    "eras": {
+      "after-rogamon": {
+        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "province": "Altenbrunn",
+        "facts": {
+          "Ruler": "TODO",
+          "Population": "TODO"
+        },
+        "text": "TODO",
+        "sublocations": {
+          "TODO: name of a quarter or place": "TODO: short description"
+        }
+      },
+      "present": {
+        "type": "TODO: City / Town / Village / Castle / Ruin",
+        "province": "Neue Expansion",
         "facts": {
           "Ruler": "TODO",
           "Population": "TODO"
