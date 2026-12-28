@@ -299,6 +299,9 @@
         if (!name || /^\d/.test(name)) return;
         const holder = t.parentNode;        // each label sits in its own <g>
         holder.classList.add("map-label");
+        // names drawn without a black outline get a solid colour on hover instead of an outline
+        const st = (t.getAttribute("style") || "") + ";" + (t.getAttribute("stroke") ? "stroke:" : "");
+        if (!/(^|;)\s*stroke\s*:/.test(st)) holder.classList.add("no-outline");
         holder.setAttribute("data-map-name", name);
         holder.setAttribute("data-map-kind", "label");
         if (entries[name]) holder.classList.add("has-entry");

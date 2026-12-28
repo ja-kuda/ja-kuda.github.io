@@ -522,6 +522,8 @@ body.map-page .site-footer { display: none; }
 .map-viewport.over-item { cursor: pointer; }
 .map-viewport.dragging { cursor: grabbing; }
 .map-stage .map-label.hover text, .map-stage .map-label.active text { fill: #fff !important; stroke: var(--wine) !important; }
+/* labels without their own outline: highlight with a solid colour only, no outline */
+.map-stage .map-label.no-outline.hover text, .map-stage .map-label.no-outline.active text { fill: var(--crystal) !important; stroke: none !important; }
 .map-stage .map-dot.hover circle, .map-stage .map-dot.active circle { fill: var(--crystal) !important; }
 /* symbols (coats of arms etc.) */
 .map-stage .map-shape { transition: filter .15s; }
